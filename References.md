@@ -15,13 +15,13 @@ Available at https://github.com/google/gson/blob/master/UserGuide.md
 `Accessed 20th February 2018`
 ***
 
-##### Android Developers - ___The Activity Lifecycle___
-Available at https://developer.android.com/guide/components/activities/activity-lifecycle.html
-`Accessed 24th January 2018`
-***
-
 ##### Android Developers - ___Drawable Resources___
 Available at https://developer.android.com/guide/topics/resources/drawable-resource.html
+`Accessed 26th February 2018`
+***
+
+##### Android Developers - ___AsyncTask___
+Available at https://developer.android.com/reference/android/os/AsyncTask.html
 `Accessed 26th February 2018`
 ***
 
