@@ -60,3 +60,8 @@ Available at https://docs.aws.amazon.com/apigateway/latest/developerguide/welcom
 `Accessed 27th February 2018`
 ***
 
+##### Oracle - ___HashMap (Java Platform SE 8 )___
+Available at https://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html
+`Accessed 1st April 2018`
+***
+
